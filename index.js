@@ -22,11 +22,12 @@ app.get('/api/saludo/:nombre', (req, res) => {
 
 app.get('/api/version', (req, res) => {
   res.json({
-    version: '2.0.0',
+    version: '3.0.0',
     autora: 'Isabella Medina Saiden',
     despliegue: 'Docker + GitHub Actions + Azure'
   });
 });
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });

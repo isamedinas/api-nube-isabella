@@ -22,7 +22,7 @@ app.get('/api/saludo/:nombre', (req, res) => {
 
 app.get('/api/version', (req, res) => {
   res.json({
-    version: '3.0.0',
+    version: '4.0.0',
     autora: 'Isabella Medina Saiden',
     despliegue: 'Docker + GitHub Actions + Azure'
   });
